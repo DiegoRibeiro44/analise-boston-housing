@@ -15,3 +15,6 @@ Thumbs.db
 # Saidas geradas
 outputs/*
 !outputs/.gitkeep
+
+# Relatório gerado pelo notebook
+notebooks/aula1.html
